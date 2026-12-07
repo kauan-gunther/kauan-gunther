@@ -9,7 +9,7 @@
 <div align="center">
   <h3>About Me</h3>
   <p>
-    <strong>Location:</strong> Balneário Barra do Sul, SC (Brazil) <br/>
+    <strong>Location:</strong> Balneário Barra do Sul SC (Brasil) <br/>
     <strong>Education:</strong> 2nd-year IT Student at <strong>IFC Araquari</strong> <br/>
     <strong>Age:</strong> 16 years old
   </p>
